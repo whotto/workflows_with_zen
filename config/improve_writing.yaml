@@ -1,0 +1,8 @@
+strategies:
+# 改善写作 - improve_writing
+- model: openrouter/openai/gpt-4o
+  prompt_name: improve_writing
+  params:
+    temperature: 0.4
+  input_format: '{{text}}'
+  output_name: improve_writing_output

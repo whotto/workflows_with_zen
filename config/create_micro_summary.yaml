@@ -1,0 +1,8 @@
+strategies:
+# 微型摘要 - create_micro_summary
+- model: openrouter/openai/gpt-5-nano
+  prompt_name: create_micro_summary
+  params:
+    temperature: 0.3
+  input_format: '{{text}}'
+  output_name: create_micro_summary_output

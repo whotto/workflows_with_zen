@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "workflows_with_zen"
+version = "0.1.1"
+description = "AI 文本处理工作流框架 - 在禅意中探索 AI 的无限可能"
+authors = ["玄清 <grow8org@gmail.com>"]
+readme = "README.md"
+homepage = "https://huanwang.org"
+repository = "https://github.com/whotto/workflows_with_zen"
+keywords = ["ai", "workflow", "llm", "text-processing", "zen"]
+license = "MIT"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pyperclip = "^1.9.0"
+litellm = "^1.52.9"
+langchain = "^0.2.7"
+python-dotenv = "^1.0.1"
+openai = "^1.35.14"
+generalagent = "^0.3.23"
+exa-py = "^1.0.16"
+schema = "^0.7.7"
+streamlit = "^1.38.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,8 @@
+strategies:
+# 提取书籍推荐 - extract_book_recommendations
+- model: openrouter/openai/gpt-5-nano
+  prompt_name: extract_book_recommendations
+  params:
+    temperature: 0.3
+  input_format: '{{text}}'
+  output_name: extract_book_recommendations_output

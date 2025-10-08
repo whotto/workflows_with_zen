@@ -1,0 +1,8 @@
+strategies:
+# 解释代码 - explain_code
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: explain_code
+  params:
+    temperature: 0.2
+  input_format: '{{text}}'
+  output_name: explain_code_output

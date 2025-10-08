@@ -1,0 +1,13 @@
+strategies:
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: mermaid_mindmap
+  params:
+    temperature: 0.1
+  input_format: ' raw material: <<text>>'
+  output_name: mindmap_generated
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: mindmap_to_outline
+  params:
+    temperature: 0.1
+  input_format: ' user input text: {{mindmap_generated}} raw material: <<text>>'
+  output_name: outline_generated

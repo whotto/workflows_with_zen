@@ -1,0 +1,8 @@
+strategies:
+# 提取商业想法 - extract_business_ideas
+- model: openrouter/openai/gpt-5-nano
+  prompt_name: extract_business_ideas
+  params:
+    temperature: 0.4
+  input_format: '{{text}}'
+  output_name: extract_business_ideas_output

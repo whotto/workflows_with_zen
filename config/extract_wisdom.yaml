@@ -1,0 +1,8 @@
+strategies:
+# 提取智慧精华 - 从文本中提炼最有价值的洞察和观点
+- model: openrouter/openai/gpt-5-mini
+  prompt_name: extract_wisdom
+  params:
+    temperature: 0.3  # 保持客观准确的提取
+  input_format: '{{text}}'
+  output_name: wisdom_extracted

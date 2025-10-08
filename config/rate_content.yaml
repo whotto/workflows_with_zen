@@ -1,0 +1,8 @@
+strategies:
+# 评估内容 - rate_content
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: rate_content
+  params:
+    temperature: 0.2
+  input_format: '{{text}}'
+  output_name: rate_content_output

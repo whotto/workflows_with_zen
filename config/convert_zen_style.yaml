@@ -1,0 +1,7 @@
+strategies:
+  - model: openrouter/openai/gpt-5
+    prompt_name: convert_zen_style
+    params:
+      temperature: 0.6
+    input_format: '{{text}}'
+    output_name: zen_style_converted

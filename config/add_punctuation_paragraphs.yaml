@@ -1,0 +1,7 @@
+strategies:
+- model: openrouter/openai/gpt-5-nano
+  params:
+    max_tokens: 10000  
+  prompt_name: add_punctuation_paragraphs
+  input_format: "{{text}}"
+  output_name: punctuation_paragraphs

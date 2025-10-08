@@ -1,0 +1,8 @@
+strategies:
+# 对比分析 - compare_and_contrast
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: compare_and_contrast
+  params:
+    temperature: 0.3
+  input_format: '{{text}}'
+  output_name: compare_and_contrast_output

@@ -1,0 +1,8 @@
+strategies:
+# 分析论断 - analyze_claims
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: analyze_claims
+  params:
+    temperature: 0.2
+  input_format: '{{text}}'
+  output_name: analyze_claims_output

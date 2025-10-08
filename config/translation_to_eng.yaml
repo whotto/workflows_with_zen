@@ -1,0 +1,23 @@
+strategies:
+  - model: openrouter/openai/gpt-5-mini
+    prompt_name: translate_en
+    input_format: "{{text}}"
+    output_name: translation
+  - model: openrouter/openai/gpt-5-mini
+    prompt_name: comment_en_trans
+    input_format: |
+      original text:
+      {{text}}
+      translation:
+      {{translation}}
+    output_name: reflection
+  - model: openrouter/openai/gpt-5-mini
+    prompt_name: improved_trans_en
+    input_format: |
+      original text:
+      {{text}}
+      translation:
+      {{translation}}
+      comments:
+      {{reflection}}
+    output_name: improvement

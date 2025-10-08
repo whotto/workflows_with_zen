@@ -1,0 +1,8 @@
+strategies:
+# 5句话摘要 - create_5_sentence_summary
+- model: openrouter/openai/gpt-5-nano
+  prompt_name: create_5_sentence_summary
+  params:
+    temperature: 0.3
+  input_format: '{{text}}'
+  output_name: create_5_sentence_summary_output

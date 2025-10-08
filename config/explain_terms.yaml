@@ -1,0 +1,8 @@
+strategies:
+# 解释术语 - explain_terms
+- model: openrouter/openai/gpt-5-nano
+  prompt_name: explain_terms
+  params:
+    temperature: 0.3
+  input_format: '{{text}}'
+  output_name: explain_terms_output

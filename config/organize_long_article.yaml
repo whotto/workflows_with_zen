@@ -1,0 +1,26 @@
+strategies:
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: mermaid_mindmap
+  params:
+    temperature: 0.1
+  input_format: ' raw material: <<text>>'
+  output_name: mindmap_generated
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: mindmap_to_outline
+  params:
+    temperature: 0.1
+  input_format: ' user input text: {{mindmap_generated}} raw material: <<text>>'
+  output_name: outline_generated
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: outline_to_article
+  params:
+    temperature: 0.5
+    split_by_markdown_level: 3
+  input_format: ' user input text: {{outline_generated}} raw material: <<text>>'
+  output_name: fullfilled_article
+- model: openrouter/openai/gpt-4o-mini
+  prompt_name: clean_unnecessary_hint
+  params:
+    temperature: 0
+  input_format: ' user input text: ((fullfilled_article))'
+  output_name: fullfilled_article_cleaned

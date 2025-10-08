@@ -1,0 +1,13 @@
+strategies:
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: correct_cn_audio_transcription
+  input_format: 'original text:
+
+    {{text}}
+
+    vocabularies:
+
+    {{memory_vocab}}
+
+    '
+  output_name: correction

@@ -1,0 +1,495 @@
+/* 专业简洁的CSS样式 - 阿里巴巴风格 */
+
+/* 全局样式 */
+.main-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* 隐藏 Streamlit 默认元素 */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+
+/* 全局背景色 */
+.stApp {
+    background-color: #1a1a1a;
+    color: #FFFFFF;
+}
+
+/* 主内容区域 */
+.block-container {
+    background-color: #1a1a1a;
+    color: #FFFFFF;
+}
+
+/* 文本颜色全局 */
+.stMarkdown, p, span, div {
+    color: #FFFFFF;
+}
+
+/* 主标题样式 - 阿里橙色系 */
+.main-title {
+    background: linear-gradient(135deg, #FF6A00 0%, #EE4000 100%);
+    padding: 3rem 2rem;
+    border-radius: 0;
+    color: white;
+    text-align: center;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(255,106,0,0.15);
+}
+
+.main-title h1 {
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+    letter-spacing: -1px;
+}
+
+.main-title .subtitle {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* 按钮样式 - 阿里橙色系 */
+.stButton > button {
+    width: 100%;
+    background: linear-gradient(135deg, #FF6A00 0%, #EE4000 100%);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(255, 106, 0, 0.2);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(255, 106, 0, 0.3);
+}
+
+/* 下载按钮样式统一 */
+.stDownloadButton > button {
+    width: 100%;
+    background: linear-gradient(135deg, #FF6A00 0%, #EE4000 100%);
+    color: white !important;
+    border: none;
+    border-radius: 4px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 8px rgba(255, 106, 0, 0.2);
+}
+
+.stDownloadButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(255, 106, 0, 0.3);
+}
+
+/* 结果区按钮容器 */
+.result-buttons {
+    display: flex;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.result-buttons > div {
+    flex: 1;
+}
+
+/* 选择框样式 */
+.stSelectbox > div > div {
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    color: #FFFFFF;
+}
+
+.stSelectbox > div > div:hover {
+    border-color: #FF6A00;
+    box-shadow: 0 2px 8px rgba(255, 106, 0, 0.3);
+}
+
+/* 选择框文字颜色 */
+.stSelectbox label {
+    color: #FFFFFF !important;
+}
+
+.stSelectbox [data-baseweb="select"] > div {
+    background-color: #2a2a2a;
+    color: #FFFFFF;
+}
+
+/* 文本区域样式 */
+.stTextArea > div > div > textarea {
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    color: #FFFFFF;
+}
+
+.stTextArea > div > div > textarea:focus {
+    border-color: #FF6A00;
+    box-shadow: 0 0 0 3px rgba(255, 106, 0, 0.3);
+    background-color: #2a2a2a;
+}
+
+.stTextArea > div > div > textarea::placeholder {
+    color: #888;
+}
+
+.stTextArea label {
+    color: #FFFFFF !important;
+}
+
+/* 侧边栏样式 */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #2a2a2a 0%, #1a1a1a 100%);
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    background: transparent;
+}
+
+/* 侧边栏文字 */
+[data-testid="stSidebar"] .stMarkdown,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] span {
+    color: #FFFFFF !important;
+}
+
+[data-testid="stSidebar"] .stCaption {
+    color: #888 !important;
+}
+
+/* 信息卡片样式 */
+.info-card {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin: 1rem 0;
+    border-left: 4px solid #667eea;
+}
+
+/* 成功消息样式 */
+.stSuccess {
+    background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+/* 会话卡片样式 */
+.session-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin: 1rem 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+.session-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transform: translateY(-2px);
+}
+
+/* Context 预览样式 */
+.context-preview {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 4px solid #2196f3;
+    margin: 1rem 0;
+}
+
+/* 聊天消息样式 */
+.chat-message-user {
+    background: rgba(33, 150, 243, 0.15);
+    padding: 1.2rem;
+    border-radius: 12px;
+    margin: 0.8rem 0;
+    border-left: 4px solid #2196f3;
+    color: #FFFFFF;
+}
+
+.chat-message-user strong, .chat-message-user p {
+    color: #FFFFFF;
+}
+
+.chat-message-assistant {
+    background: rgba(156, 39, 176, 0.15);
+    padding: 1.2rem;
+    border-radius: 12px;
+    margin: 0.8rem 0;
+    border-left: 4px solid #9c27b0;
+    color: #FFFFFF;
+}
+
+.chat-message-assistant strong, .chat-message-assistant p {
+    color: #FFFFFF;
+}
+
+/* 标签页样式 */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: transparent;
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 50px;
+    background: #2a2a2a;
+    border-radius: 8px 8px 0 0;
+    padding: 0 24px;
+    font-weight: 600;
+    color: #FFFFFF;
+    border: 1px solid #444;
+    border-bottom: none;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, #FF6A00 0%, #EE4000 100%);
+    color: white;
+    border-color: #FF6A00;
+}
+
+/* 标签页内容区域 */
+.stTabs [data-baseweb="tab-panel"] {
+    background-color: transparent;
+}
+
+/* 工作流分类标题 */
+.workflow-category {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #667eea;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 1rem;
+    padding: 0.5rem 0;
+    border-bottom: 2px solid #667eea;
+}
+
+/* 选择框分类标题样式 */
+div[data-baseweb="select"] > div {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+/* 输入框焦点特效 */
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #FF6A00;
+    box-shadow: 0 0 0 3px rgba(255, 106, 0, 0.3);
+}
+
+/* Caption 文字颜色 */
+.stCaption {
+    color: #888 !important;
+}
+
+/* 通用文字颜色 */
+p, span, label, div {
+    color: #FFFFFF;
+}
+
+/* 输入框文字 */
+input {
+    background-color: #2a2a2a;
+    color: #FFFFFF;
+    border: 1px solid #444;
+}
+
+input::placeholder {
+    color: #888;
+}
+
+/* 页面容器样式 */
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+    max-width: 1100px;
+}
+
+/* 标题样式统一 - 阿里橙色 */
+.block-container h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 0.8rem;
+    margin-top: 0;
+    border-left: 3px solid #FF6A00;
+    padding-left: 0.8rem;
+}
+
+/* 分隔线样式 */
+hr {
+    margin: 1.5rem 0;
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #e0e0e0, transparent);
+}
+
+/* 减少选择框高度 */
+.stSelectbox {
+    margin-bottom: 0.5rem;
+}
+
+/* 文本区域优化 */
+.stTextArea {
+    margin-bottom: 0;
+}
+
+/* 信息提示框优化 */
+.stInfo {
+    background: rgba(33, 150, 243, 0.15);
+    border-left: 4px solid #2196f3;
+    border-radius: 8px;
+    padding: 1rem;
+    color: #FFFFFF;
+}
+
+.stWarning {
+    background: rgba(255, 152, 0, 0.15);
+    border-left: 4px solid #ff9800;
+    border-radius: 8px;
+    padding: 1rem;
+    color: #FFFFFF;
+}
+
+.stSuccess {
+    background: rgba(76, 175, 80, 0.15);
+    border-left: 4px solid #4caf50;
+    border-radius: 8px;
+    padding: 1rem;
+    color: #FFFFFF;
+}
+
+/* Expander 样式优化 */
+.streamlit-expanderHeader {
+    background: #2a2a2a;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    color: #FFFFFF;
+}
+
+.streamlit-expanderHeader:hover {
+    background: #333;
+}
+
+.streamlit-expanderContent {
+    background: #2a2a2a;
+    border: 1px solid #444;
+    border-top: none;
+    color: #FFFFFF;
+}
+
+/* Expander 文字颜色 */
+[data-testid="stExpander"] {
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+}
+
+[data-testid="stExpander"] p,
+[data-testid="stExpander"] label {
+    color: #FFFFFF !important;
+}
+
+/* 侧边栏优化 */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    background: transparent;
+}
+
+/* 标签页激活状态优化 */
+button[data-baseweb="tab"][aria-selected="true"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-weight: 600;
+}
+
+/* 滚动条样式 - 阿里橙色 */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f5f5f5;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #FF6A00 0%, #EE4000 100%);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #EE4000 0%, #DD3000 100%);
+}
+
+/* 卡片悬停效果增强 */
+.card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+/* 渐变文字效果 */
+.gradient-text {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .main-title h1 {
+        font-size: 1.8rem;
+    }
+    .main-title p {
+        font-size: 0.95rem;
+    }
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+/* 加载动画优化 */
+.stSpinner > div {
+    border-color: #667eea transparent transparent transparent;
+}
+
+/* 成功消息动画 */
+.stSuccess {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

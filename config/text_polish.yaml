@@ -1,0 +1,8 @@
+strategies:
+# 文本润色工作流 - 使用GPT-4o进行专业润色
+- model: openrouter/openai/gpt-4o
+  prompt_name: text_polish
+  params:
+    temperature: 0.3  # 保持一定创造性但确保稳定输出
+  input_format: '{{text}}'
+  output_name: polished_text

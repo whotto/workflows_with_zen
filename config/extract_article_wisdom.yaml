@@ -1,0 +1,8 @@
+strategies:
+# 提取文章智慧 - extract_article_wisdom
+- model: openrouter/openai/gpt-5-nano
+  prompt_name: extract_article_wisdom
+  params:
+    temperature: 0.3
+  input_format: '{{text}}'
+  output_name: extract_article_wisdom_output

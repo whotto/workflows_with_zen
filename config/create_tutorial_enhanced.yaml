@@ -1,0 +1,7 @@
+strategies:
+  - model: openrouter/anthropic/claude-sonnet-4.5
+    prompt_name: create_tutorial_enhanced
+    params:
+      temperature: 0.7
+    input_format: '{{text}}'
+    output_name: enhanced_tutorial

@@ -1,0 +1,8 @@
+strategies:
+# 提取洞察 - extract_insights
+- model: openrouter/openai/gpt-5-mini
+  prompt_name: extract_insights
+  params:
+    temperature: 0.3
+  input_format: '{{text}}'
+  output_name: extract_insights_output

@@ -1,0 +1,36 @@
+strategies:
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: query_first_line_english
+  params:
+    temperature: 0
+  input_format: ' <<text>>'
+  output_name: first_line_english
+- tool_name: exa_search
+  tool_params:
+    category: research paper
+  input_format: <<first_line_english>>
+  output_name: exa_result
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: mermaid_mindmap
+  params:
+    temperature: 0.1
+  input_format: ' raw material: <<exa_result>>'
+  output_name: mindmap_generated
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: mindmap_to_outline
+  params:
+    temperature: 0.1
+  input_format: ' user input text: <<mindmap_generated>> raw material: <<exa_result>>'
+  output_name: outline_generated
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: outline_to_literature_review_source
+  params:
+    temperature: 0.5
+  input_format: ' user input text: {{outline_generated}} raw material: <<exa_result>>'
+  output_name: fullfilled_literature_review
+- model: openrouter/openai/gpt-4o-2024-11-20
+  prompt_name: convert_literature_review_style
+  params:
+    temperature: 0.2
+  input_format: ' ((fullfilled_literature_review))'
+  output_name: literature_review_style_converted

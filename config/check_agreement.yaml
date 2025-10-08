@@ -1,0 +1,8 @@
+strategies:
+# 检查一致性 - check_agreement
+- model: openrouter/openai/gpt-5-nano
+  prompt_name: check_agreement
+  params:
+    temperature: 0.2
+  input_format: '{{text}}'
+  output_name: check_agreement_output

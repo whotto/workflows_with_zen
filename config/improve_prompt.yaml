@@ -1,0 +1,8 @@
+strategies:
+# 改进提示词 - improve_prompt
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: improve_prompt
+  params:
+    temperature: 0.4
+  input_format: '{{text}}'
+  output_name: improve_prompt_output

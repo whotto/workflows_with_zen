@@ -1,0 +1,41 @@
+strategies:
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: query_first_line_english
+  params:
+    temperature: 0
+  input_format: '<<text>>'
+  output_name: first_line_english
+- tool_name: exa_search
+  tool_params:
+    category: news
+  input_format: <<first_line_english>>
+  output_name: exa_news_result
+- tool_name: exa_search
+  tool_params:
+    category: tweet
+  input_format: <<first_line_english>>
+  output_name: exa_tweet_result
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: mermaid_mindmap
+  params:
+    temperature: 0.1
+  input_format: 'raw material: <<exa_news_result>> <<exa_tweet_result>>'
+  output_name: mindmap_generated
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: mindmap_to_outline
+  params:
+    temperature: 0.1
+  input_format: 'user input text: <<mindmap_generated>> raw material: <<exa_news_result>> <<exa_tweet_result>>'
+  output_name: outline_generated
+- model: openrouter/anthropic/claude-sonnet-4.5
+  prompt_name: outline_to_blog_source
+  params:
+    temperature: 0.5
+  input_format: 'user input text: ((outline_generated)) raw material: <<exa_news_result>> <<exa_tweet_result>>'
+  output_name: fullfilled_blog_source
+- model: openrouter/openai/gpt-5
+  prompt_name: convert_zen_style
+  params:
+    temperature: 0.6
+  input_format: '<<fullfilled_blog_source>>'
+  output_name: zen_style_converted
